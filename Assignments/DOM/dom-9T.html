@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+    <thead>
+     <tr>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Place</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>PhoneNumber</th>
+     </tr>
+    </thead>
+    <tbody id="d3"></tbody>
+    </table>
+    <script>
+     var employees= [{
+    "firstName": "John",
+    "lastName": "Doe",
+    "place": "New York",
+    "age": 30,
+    "email": "john.doe@example.com",
+    "phoneNumber": "123-456-7890"
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "place": "Los Angeles",
+    "age": 25,
+    "email": "jane.smith@example.com",
+    "phoneNumber": "987-654-3210"
+  },
+  {
+    "firstName": "Peter",
+    "lastName": "Jones",
+    "place": "Chicago",
+    "age": 35,
+    "email": "peter.jones@example.com",
+    "phoneNumber": "555-123-4567"
+  },
+  {
+    "firstName": "Alice",
+    "lastName": "Williams",
+    "place": "Houston",
+    "age": 28,
+    "email": "alice.williams@example.com",
+    "phoneNumber": "111-222-3333"
+  },
+  {
+    "firstName": "Bob",
+    "lastName": "Brown",
+    "place": "Phoenix",
+    "age": 42,
+    "email": "bob.brown@example.com",
+    "phoneNumber": "444-555-6666"
+  },
+  {
+    "firstName": "Eve",
+    "lastName": "Davis",
+    "place": "Philadelphia",
+    "age": 31,
+    "email": "eve.davis@example.com",
+    "phoneNumber": "777-888-9999"
+  },
+  {
+    "firstName": "Charlie",
+    "lastName": "Miller",
+    "place": "San Antonio",
+    "age": 27,
+    "email": "charlie.miller@example.com",
+    "phoneNumber": "000-999-8888"
+  },
+  {
+    "firstName": "Sophia",
+    "lastName": "Wilson",
+    "place": "San Diego",
+    "age": 33,
+    "email": "sophia.wilson@example.com",
+    "phoneNumber": "123-000-5555"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Moore",
+    "place": "Dallas",
+    "age": 39,
+    "email": "david.moore@example.com",
+    "phoneNumber": "666-111-4444"
+  },
+  {
+    "firstName": "Olivia",
+    "lastName": "Taylor",
+    "place": "San Jose",
+    "age": 26,
+    "email": "olivia.taylor@example.com",
+    "phoneNumber": "333-777-2222"
+  }
+] 
+    employees.forEach(function(emp){
+    var ntr = document.createElement("tr") 
+    var ftd = document.createElement("td")
+    ftd.innerHTML = emp.firstname;
+    var ltd = document.createElement("td")
+    ltd.innerHTML = emp.lasttname;
+    var ptd = document.createElement("td")
+    ptd.innerHTML = emp.place;
+    var atd = document.createElement("td")
+    atd.innerHTML = emp.age;
+    var etd = document.createElement("td")
+    etd.innerHTML = emp.email-id;
+    var phtd = document.createElement("td")
+    phtd.innerHTML = emp.phonenumber;
+    ntr.appendChild(ftd)
+    ntr.appendChild(ftd)
+    ntr.appendChild(ptd)
+    ntr.appendChild(atd)
+    ntr.appendChild(etd)
+    ntr.appendChild(phtd)
+    document.getElementById("d3").appendChild(ntr)
+ })
+  </script>
+  </body>
+  </html>

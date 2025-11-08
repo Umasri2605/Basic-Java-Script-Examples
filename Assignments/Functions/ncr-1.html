@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function factorial(n,r){
+            var p=1;
+            for(i=n;i>=1;i--){
+                p=p*i;
+            }
+            return p;
+        }
+        var nCr;
+        var n=+prompt();
+        var r=+prompt();
+        var c=n-r;
+        np=factorial(n);
+        rp=factorial(r);
+        cp=factorial(c);
+        var nCr=np/(rp*cp);
+        console.log(nCr);
+    
+        
+    
+    </script>
+</body>
+</html>

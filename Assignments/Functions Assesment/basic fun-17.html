@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function armstrong(num){
+        var num;
+        var temp=num;
+        var arm=num;
+        var sum=0;
+        var digit;
+        var count=0;
+        while(num>0){
+        digit=num%10;
+        count++;
+        num=parseInt(num/10);
+    }
+        while(temp>0){
+        digit=temp%10;
+        sum=sum+(digit**count);
+        temp=parseInt(temp/10);
+    }
+       
+       if(arm===sum){
+         console.log("It is a armstrong number")
+       }
+       else{
+         console.log("It is not a Armstrong number")
+       }
+
+    }
+      var num=+prompt();
+      var res=armstrong(num);
+      
+      
+    </script>
+   </body>
+</html>

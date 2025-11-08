@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function palindrome(x){
+          var num;  
+          var temp=num;
+          var rem;
+          var sum=0; 
+          while(num>0){
+            rem=num%10;
+            sum=sum*10+rem;
+            num=parseInt(num/10);
+       } 
+        if(temp===sum){
+            console.log("Palindrome number")
+        }
+        else{
+            console.log("Not a palindrome number")
+        }
+         
+    }  
+     
+       var n=+prompt();
+       var res=palindrome(n);
+    </script>
+</body>
+</html>

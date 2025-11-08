@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var i=0;
+        var s="GANG LEADER CHIRANJEEVI"
+        var t1=setInterval(function(){
+            console.log(s[i]);
+            i++;
+            if(i===s.length){
+                clearInterval(t1)
+            }
+
+        },100)
+
+    </script>
+</body>
+</html>

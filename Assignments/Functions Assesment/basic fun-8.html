@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      function digit(x){
+        var count=0;
+        for( var i=x;i>0;i=Math.floor(i/10)){
+        count++;
+    }
+       return count; 
+} 
+     var n=+prompt(); 
+     var res=digit(n);
+     console.log(res);
+    </script>
+</body>
+</html>

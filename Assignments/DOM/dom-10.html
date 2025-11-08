@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="d1"></ul>
+    <script>
+        var ar=["https://images.pexels.com/photos/31378725/pexels-photo-31378725/free-photo-of-sunlit-modern-building-exterior-in-kennesaw.jpeg?auto=compress&cs=tinysrgb&w=300",
+        "https://images.pexels.com/photos/31378788/pexels-photo-31378788/free-photo-of-kennesaw-historic-building-with-american-flag.jpeg?auto=compress&cs=tinysrgb&w=300",
+        "https://images.pexels.com/photos/14445305/pexels-photo-14445305.jpeg?auto=compress&cs=tinysrgb&w=300",
+        "https://images.pexels.com/photos/15110993/pexels-photo-15110993/free-photo-of-nature-spreading.jpeg?auto=compress&cs=tinysrgb&w=300",
+        "https://images.pexels.com/photos/15201360/pexels-photo-15201360/free-photo-of-buildings.jpeg?auto=compress&cs=tinysrgb&w=300"];
+         ar.forEach(function(im){
+        var nimg=document.createElement("img") 
+        nimg.src=im;
+        nimg.style.width="200px";
+        nimg.style.padding="20px";
+        document.getElementById("d1").appendChild(nimg) 
+            
+         });  
+    
+    
+    
+    
+    </script>
+</body>
+</html>
